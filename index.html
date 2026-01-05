@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SDLC Model Advisor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SDLC Model Advisor</h1>
+    <p>Helping you choose the right Software Development Life Cycle model</p>
+</header>
+
+<section id="home">
+    <h2>Overview</h2>
+    <p>
+        Software Development Life Cycle (SDLC) models describe how software is planned,
+        developed, tested, and maintained. Choosing the correct SDLC model is important
+        because it affects project cost, quality, and success.
+    </p>
+</section>
+
+<section id="learn">
+    <h2>Learn SDLC Models</h2>
+
+    <div class="card">
+        <h3>Waterfall Model</h3>
+        <p>A linear and sequential model where each phase must be completed before the next begins.</p>
+        <strong>Strengths:</strong>
+        <ul>
+            <li>Easy to understand and manage</li>
+            <li>Clear documentation</li>
+        </ul>
+        <strong>Weaknesses:</strong>
+        <ul>
+            <li>Not flexible to changes</li>
+            <li>Late testing</li>
+        </ul>
+        <strong>Use cases:</strong>
+        <p>Small projects with stable requirements</p>
+    </div>
+
+    <div class="card">
+        <h3>Agile Model</h3>
+        <p>An iterative and flexible approach that delivers software in small increments.</p>
+        <strong>Strengths:</strong>
+        <ul>
+            <li>Highly flexible</li>
+            <li>Continuous customer feedback</li>
+        </ul>
+        <strong>Weaknesses:</strong>
+        <ul>
+            <li>Hard to estimate cost</li>
+            <li>Requires active customer involvement</li>
+        </ul>
+        <strong>Use cases:</strong>
+        <p>Dynamic projects with changing requirements</p>
+    </div>
+
+    <div class="card">
+        <h3>Iterative Model</h3>
+        <p>Develops the system in repeated cycles, improving it each time.</p>
+        <strong>Strengths:</strong>
+        <ul>
+            <li>Early working software</li>
+            <li>Easy to handle changes</li>
+        </ul>
+        <strong>Weaknesses:</strong>
+        <ul>
+            <li>Needs good planning</li>
+            <li>Can become complex</li>
+        </ul>
+        <strong>Use cases:</strong>
+        <p>Medium-sized projects</p>
+    </div>
+
+    <div class="card">
+        <h3>Spiral Model</h3>
+        <p>A risk-driven model combining iterative development and risk analysis.</p>
+        <strong>Strengths:</strong>
+        <ul>
+            <li>Strong risk management</li>
+            <li>Good for complex systems</li>
+        </ul>
+        <strong>Weaknesses:</strong>
+        <ul>
+            <li>Expensive</li>
+            <li>Requires expertise</li>
+        </ul>
+        <strong>Use cases:</strong>
+        <p>Large and high-risk projects</p>
+    </div>
+</section>
+
+<section id="comparison">
+    <h2>Comparison of SDLC Models</h2>
+    <table>
+        <tr>
+            <th>Criteria</th>
+            <th>Waterfall</th>
+            <th>Agile</th>
+            <th>Iterative</th>
+            <th>Spiral</th>
+        </tr>
+        <tr>
+            <td>Requirements Stability</td>
+            <td>High</td>
+            <td>Low</td>
+            <td>Medium</td>
+            <td>Medium</td>
+        </tr>
+        <tr>
+            <td>Risk Level</td>
+            <td>Low</td>
+            <td>Medium</td>
+            <td>Medium</td>
+            <td>High</td>
+        </tr>
+        <tr>
+            <td>Customer Involvement</td>
+            <td>Low</td>
+            <td>High</td>
+            <td>Medium</td>
+            <td>High</td>
+        </tr>
+        <tr>
+            <td>Flexibility</td>
+            <td>Low</td>
+            <td>High</td>
+            <td>Medium</td>
+            <td>High</td>
+        </tr>
+        <tr>
+            <td>Project Size</td>
+            <td>Small</td>
+            <td>Any</td>
+            <td>Medium</td>
+            <td>Large</td>
+        </tr>
+    </table>
+</section>
+
+<section id="quiz">
+    <h2>SDLC Advisor Quiz</h2>
+
+    <label>How stable are the requirements?</label>
+    <select id="requirements">
+        <option value="waterfall">Very Stable</option>
+        <option value="iterative">Somewhat Stable</option>
+        <option value="agile">Changing</option>
+    </select>
+
+    <label>Risk level of the project?</label>
+    <select id="risk">
+        <option value="waterfall">Low</option>
+        <option value="iterative">Medium</option>
+        <option value="spiral">High</option>
+    </select>
+
+    <label>Project size?</label>
+    <select id="size">
+        <option value="waterfall">Small</option>
+        <option value="iterative">Medium</option>
+        <option value="spiral">Large</option>
+    </select>
+
+    <label>Customer involvement?</label>
+    <select id="customer">
+        <option value="waterfall">Low</option>
+        <option value="iterative">Medium</option>
+        <option value="agile">High</option>
+    </select>
+
+    <label>Ability to handle change?</label>
+    <select id="change">
+        <option value="waterfall">Low</option>
+        <option value="iterative">Medium</option>
+        <option value="agile">High</option>
+    </select>
+
+    <button onclick="getRecommendation()">Get Recommendation</button>
+
+    <p id="result"></p>
+</section>
+
+<section id="save">
+    <h2>Save Scenario</h2>
+
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="title" placeholder="Project Title">
+    <textarea id="description" placeholder="Project Description"></textarea>
+
+    <button onclick="submitData()">Submit</button>
+    <p id="message"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
